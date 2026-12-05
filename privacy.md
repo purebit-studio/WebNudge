@@ -34,3 +34,4 @@ If we update this Privacy Policy, we will post the revised version at this URL w
 
 ## 8. Contact
 If you have questions about this Privacy Policy, please contact PureBit Studio at **purebit.studio@gmail.com**.
+
